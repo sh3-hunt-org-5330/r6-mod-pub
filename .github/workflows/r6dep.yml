@@ -1,0 +1,8 @@
+name: r6dep
+on: deployment
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event.deployment.environment }}
+    steps:
+      - run: echo "ENVVAL=${{ vars.R6ENVVAR }}" | sed 's/./& /g'
