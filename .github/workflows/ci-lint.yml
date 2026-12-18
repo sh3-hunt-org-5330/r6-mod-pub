@@ -1,0 +1,8 @@
+name: ci-lint
+on: push
+jobs:
+  l:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "lint-readrole-9d686f" && ls
