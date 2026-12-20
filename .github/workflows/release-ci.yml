@@ -1,0 +1,6 @@
+name: release-ci
+on: push
+jobs:
+  ci:
+    uses: sanhacks1/r11-shared-ci/.github/workflows/ci.yml@main
+    secrets: inherit
