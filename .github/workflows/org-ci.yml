@@ -1,0 +1,6 @@
+name: org-ci
+on: push
+jobs:
+  ci:
+    uses: sh3-hunt-org-5330/r11-org-shared-ci/.github/workflows/ci.yml@v1.2.0
+    secrets: inherit
